@@ -19,6 +19,7 @@ body {
   height: auto;
   border-radius: 20px;
   box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  display: block;
 }
 
 .overlay-text {
@@ -27,10 +28,11 @@ body {
   left: 50%;
   transform: translate(-50%, -50%);
   color: white;
-  background: rgba(0, 123, 255, 0.5);
-  padding: 20px;
-  border-radius: 15px;
-  backdrop-filter: blur(6px);
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: rgba(0, 123, 255, 0.4); /* shaffof fon */
+  backdrop-filter: blur(4px);
+  pointer-events: none; /* yozuv rasmni bosishga halal qilmaydi */
 }
 
 .overlay-text h1 {
@@ -39,5 +41,6 @@ body {
 }
 
 .overlay-text p {
+  margin: 5px 0 0;
   font-size: 1.2rem;
 }
